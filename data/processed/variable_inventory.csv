@@ -1,0 +1,53 @@
+Variable Name,Measure,Domain,Valid N,Missing N,Missing %
+v069_rawvalue,Some College,Education,3143,9,0.29
+v168_rawvalue,High School Completion,Education,3144,8,0.25
+v021_rawvalue,High School Graduation,Education,2497,655,20.78
+v159_rawvalue,Reading Scores,Education,2592,560,17.77
+v160_rawvalue,Math Scores,Education,2893,259,8.22
+v167_rawvalue,School Segregation,Education,2931,221,7.01
+v169_rawvalue,School Funding Adequacy,Education,3053,99,3.14
+v065_rawvalue,Free or Reduced-Price Lunch,Education,2910,242,7.68
+v149_rawvalue,Disconnected Youth,Education,1153,1999,63.42
+v001_rawvalue,Premature Death,Health-related,3088,64,2.03
+v036_rawvalue,Poor Physical Health Days,Health-related,3144,8,0.25
+v037_rawvalue,Low Birth Weight,Health-related,3043,109,3.46
+v042_rawvalue,Poor Mental Health Days,Health-related,3144,8,0.25
+v062_rawvalue,Mental Health Providers,Health-related,2973,179,5.68
+v005_rawvalue,Preventable Hospital Stays,Health-related,3069,83,2.63
+v135_rawvalue,Injury Deaths,Health-related,3043,109,3.46
+v147_rawvalue,Life Expectancy,Health-related,3068,84,2.66
+v127_rawvalue,Premature Age-Adjusted Mortality,Health-related,3088,64,2.03
+v128_rawvalue,Child Mortality,Health-related,2058,1094,34.71
+v129_rawvalue,Infant Mortality,Health-related,1180,1972,62.56
+v144_rawvalue,Frequent Physical Distress,Health-related,3144,8,0.25
+v060_rawvalue,Diabetes Prevalence,Health-related,3144,8,0.25
+v011_rawvalue,Adult Obesity,Health-related,3144,8,0.25
+v145_rawvalue,Frequent Mental Distress,Health-related,3144,8,0.25
+v161_rawvalue,Suicides,Health-related,2448,704,22.34
+v134_rawvalue,Alcohol-Impaired Driving Deaths,Health-related,3117,35,1.11
+v138_rawvalue,Drug Overdose Deaths,Health-related,2010,1142,36.23
+v039_rawvalue,Motor Vehicle Crash Deaths,Health-related,2704,448,14.21
+v180_rawvalue,Functional Limitations,Health-related,3144,8,0.25
+v063_rawvalue,Median Household Income,Contextual,3143,9,0.29
+v024_rawvalue,Children in Poverty,Contextual,3143,9,0.29
+v023_rawvalue,Unemployment,Contextual,3142,10,0.32
+v044_rawvalue,Income Inequality,Contextual,3122,30,0.95
+v170_rawvalue,Living Wage,Contextual,0,3152,100.0
+v085_rawvalue,Uninsured,Contextual,3143,9,0.29
+v003_rawvalue,Uninsured Adults,Contextual,3143,9,0.29
+v122_rawvalue,Uninsured Children,Contextual,3143,9,0.29
+v133_rawvalue,Food Environment Index,Contextual,3100,52,1.65
+v139_rawvalue,Food Insecurity,Contextual,3144,8,0.25
+v136_rawvalue,Severe Housing Problems,Contextual,3144,8,0.25
+v154_rawvalue,Severe Housing Cost Burden,Contextual,3138,14,0.44
+v052_rawvalue,Population Below 18,Contextual,3144,8,0.25
+v058_rawvalue,Rural Population,Contextual,3144,8,0.25
+v051_rawvalue,Population,Contextual,3144,8,0.25
+v141_rawvalue,Residential Segregation,Demographic,2064,1088,34.52
+v053_rawvalue,Population 65 and Older,Demographic,3144,8,0.25
+v057_rawvalue,Female Population,Demographic,3144,8,0.25
+v055_rawvalue,American Indian or Alaska Native,Demographic,3144,8,0.25
+v081_rawvalue,Asian Population,Demographic,3144,8,0.25
+v056_rawvalue,Hispanic Population,Demographic,3144,8,0.25
+v054_rawvalue,Non-Hispanic Black Population,Demographic,3144,8,0.25
+v126_rawvalue,Non-Hispanic White Population,Demographic,3144,8,0.25

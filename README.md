@@ -6,7 +6,9 @@
 **Program:** TruBridge Healthcare Data Analytics Externship  
 **Year:** 2026
 
-[Read the Healthcare Practitioner's Brief](https://sanjaykshetri.github.io/TruBridge-Healthcare-Externship/)
+## Published Healthcare Practitioner's Brief
+
+[Read the Healthcare Practitioner's Brief](https://trubridge-healthcare-externship.vercel.app/)
 
 ## Project Overview
 
